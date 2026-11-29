@@ -17,7 +17,6 @@ fish:
 	@mkdir -p ~/.config/fish/functions
 	@ln -sfnv $(abspath fish/config.fish)                      ~/.config/fish/
 	@ln -sfnv $(abspath fish/functions/fish_prompt.fish)       ~/.config/fish/functions/
-	@ln -sfnv $(abspath fish/functions/fish_right_prompt.fish) ~/.config/fish/functions/
 	@ln -sfnv $(abspath fish/functions/fish_remove_path.fish)  ~/.config/fish/functions/
 	@ln -sfnv $(abspath fish/functions/fzfc.fish)              ~/.config/fish/functions/
 
@@ -31,7 +30,7 @@ go:
 
 python:
 	@mkdir -p ~/.ipython/profile_default
-	@ln -sfnv $(abspath ipython_config.py) ~/.ipython/profile_default
+	@ln -sfnv $(abspath python/ipython_config.py) ~/.ipython/profile_default
 	@ln -sfnv $(abspath python/.flake8)    ~/
 
 tmux:
@@ -50,7 +49,6 @@ uninstall:
 	@-rm -v ~/.emacs.d/init.el
 	@-rm -v ~/.config/fish/config.fish
 	@-rm -v ~/.config/fish/functions/fish_prompt.fish
-	@-rm -v ~/.config/fish/functions/fish_right_prompt.fish
 	@-rm -v ~/.config/git/config
 	@-rm -v ~/.goenvrc
 	@-rm -v ~/.flake8
